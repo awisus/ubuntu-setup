@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenCode Service
+After=network.target
+
+[Service]
+Type=forking
+ExecStart=/home/jens/.opencode/bin/opencode service start
+ExecStop=/home/jens/.opencode/bin/opencode service stop
+
+[Install]
+WantedBy=default.target
